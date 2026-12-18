@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>yplexclient – a Minecraft client</title>
+<meta name="claude:search" content="Landing page for yplexclient, a Minecraft client. Shows a pixel-block Y logo, a download button, a short feature list, install steps and a FAQ. Aqua and teal colors with blocky pixel type. Similar to a game mod or launcher download site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Bricolage+Grotesque:wght@400;600&display=swap">
+<style>
+:root{--bg:#e0f7fa;--ink:#0b2a33;--mute:#3d6671;--line:#9fd8e2;--acc:#067a8c;--acc2:#044f5c;--on-acc:#fff;--panel:#c4eef5;
+--px:"Silkscreen","Courier New",monospace;--sans:"Bricolage Grotesque",system-ui,sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#08232b;--ink:#e0fbff;--mute:#8cc3cd;--line:#1d4a56;--acc:#2fd6ec;--acc2:#127a8a;--on-acc:#04262d;--panel:#0f3340}}
+:root[data-theme="dark"]{--bg:#08232b;--ink:#e0fbff;--mute:#8cc3cd;--line:#1d4a56;--acc:#2fd6ec;--acc2:#127a8a;--on-acc:#04262d;--panel:#0f3340}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--sans)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.brand{font:700 20px var(--px);text-decoration:none;letter-spacing:.02em}
+nav{display:flex;gap:22px;font-size:15px}
+nav a{text-decoration:none;color:var(--mute)}
+nav a:hover{color:var(--ink)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding:56px 0 88px}
+h1{font:700 clamp(40px,7vw,76px)/1 var(--px);margin:0 0 20px;letter-spacing:-.01em}
+.lead{max-width:34ch;font-size:20px;color:var(--mute);margin:0 0 32px}
+.btns{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-block;font:700 16px var(--px);padding:16px 26px;background:var(--acc);color:var(--on-acc);text-decoration:none;border:0;box-shadow:0 6px 0 var(--acc2);transition:transform .08s,box-shadow .08s}
+.btn:hover{transform:translateY(2px);box-shadow:0 4px 0 var(--acc2)}
+.btn:active{transform:translateY(6px);box-shadow:0 0 0 var(--acc2)}
+.ver{color:var(--mute);font-size:15px}
+.logo{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;max-width:380px;width:100%;margin-left:auto;aspect-ratio:1}
+.logo i{background:transparent;display:block;transition:transform .12s}
+.logo i.on{background:var(--acc);box-shadow:inset -4px -4px 0 rgba(0,0,0,.22),inset 4px 4px 0 rgba(255,255,255,.22)}
+.logo i.on:hover{transform:translate(-3px,-5px)}
+.logo i.on.b{background:#3fd9ee}
+section{padding:72px 0;border-top:2px solid var(--line)}
+h2{font:700 clamp(24px,4vw,34px)/1.15 var(--px);margin:0 0 36px}
+.feat{display:grid;grid-template-columns:240px 1fr;gap:12px 40px;padding:22px 0;border-bottom:1px solid var(--line)}
+.feat:first-of-type{border-top:1px solid var(--line)}
+.feat h3{margin:0;font:700 16px var(--px)}
+.feat p{margin:0;color:var(--mute);max-width:56ch}
+ol{margin:0;padding:0;list-style:none;counter-reset:s;display:grid;gap:14px;max-width:640px}
+ol li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;align-items:start}
+ol li::before{content:counter(s);font:700 16px var(--px);background:var(--panel);width:34px;height:34px;display:grid;place-items:center}
+details{border-bottom:1px solid var(--line);padding:16px 0;max-width:680px}
+summary{cursor:pointer;font-weight:600}
+details p{margin:10px 0 0;color:var(--mute)}
+footer{padding:36px 0 48px;border-top:2px solid var(--line);color:var(--mute);font-size:15px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+@media (max-width:760px){.hero{grid-template-columns:1fr;padding-top:24px}.logo{margin:0;max-width:260px}.feat{grid-template-columns:1fr}nav{gap:14px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="brand" href="#top">yplexclient</a>
+  <nav><a href="#features">Features</a><a href="#install">Install</a><a href="#faq">FAQ</a></nav>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div>
+    <h1>yplexclient</h1>
+    <p class="lead">A smooth Minecraft client with full control over how your game looks and feels.</p>
+    <div class="btns">
+      <a class="btn" href="#install">Download</a>
+      <span class="ver">Version 1.0 · Windows, macOS, Linux</span>
+    </div>
+  </div>
+  <div class="logo" id="logo" role="img" aria-label="Pixel block Y logo"></div>
+</div>
+
+<section id="features">
+  <h2>What you get</h2>
+  <div class="feat"><h3>Higher frame rates</h3><p>Tuned rendering keeps the game smooth on low-end and high-end machines alike.</p></div>
+  <div class="feat"><h3>Built-in modules</h3><p>Turn features on and off in one menu. Move and resize every on-screen element.</p></div>
+  <div class="feat"><h3>Saved profiles</h3><p>Keep a separate setup for each server or playstyle and switch in one click.</p></div>
+  <div class="feat"><h3>Automatic updates</h3><p>The client updates itself when a new version is out, so you never reinstall.</p></div>
+</section>
+
+<section id="install">
+  <h2>Install in three steps</h2>
+  <ol>
+    <li>Download the installer for your system.</li>
+    <li>Run it and pick your Minecraft version.</li>
+    <li>Launch yplexclient and sign in with your Minecraft account.</li>
+  </ol>
+  <p style="margin-top:32px"><a class="btn" href="#">Download yplexclient</a></p>
+</section>
+
+<section id="faq">
+  <h2>Questions</h2>
+  <details><summary>Which Minecraft versions work?</summary><p>List your supported versions here.</p></details>
+  <details><summary>Is it safe to use on servers?</summary><p>Say which servers allow the client and which features to turn off.</p></details>
+  <details><summary>Where do I report a bug?</summary><p>Add a link to your Discord or issue tracker.</p></details>
+</section>
+</main>
+
+<footer><span>yplexclient is not affiliated with Mojang or Microsoft.</span><span>© 2026 yplexclient</span></footer>
+</div>
+<script>
+(function(){
+var rows=["1000001","0100010","0010100","0001000","0001000","0001000","0001000"],el=document.getElementById("logo"),h="";
+rows.forEach(function(r,y){for(var x=0;x<7;x++){h+='<i class="'+(r[x]==="1"?"on"+((x+y)%3===0?" b":""):"")+'"></i>'}});
+el.innerHTML=h;
+})();
+</script>
+</body>
+</html>
